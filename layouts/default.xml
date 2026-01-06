@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LabkiChameleonSkin - Default Layout (Minimal)
+  
+  Starting with a minimal working layout using only core Chameleon components.
+-->
+<structure xmlns="https://github.com/cmln/chameleon/layout/1.0">
+
+	<!-- Navigation Bar -->
+	<grid mode="fixedwidth">
+		<row>
+			<cell span="12">
+				<component type="NavbarHorizontal" class="navbar-dark bg-dark" collapsible="yes">
+					<component type="Logo" position="head" />
+					<component type="Menu" flatten="navigation" />
+					<component type="PersonalTools" position="right" />
+					<component type="SearchBar" position="right" buttons="go" />
+				</component>
+			</cell>
+		</row>
+	</grid>
+
+	<!-- Main Content Area -->
+	<grid mode="fixedwidth">
+		<row>
+			<!-- Sidebar -->
+			<cell span="3" class="d-none d-lg-block">
+				<component type="NavMenu" flatten="sidebar" />
+			</cell>
+
+			<!-- Content -->
+			<cell span="12 lg-9">
+				<component type="MainContent" />
+			</cell>
+		</row>
+	</grid>
+
+	<!-- Footer -->
+	<grid mode="fixedwidth">
+		<row>
+			<cell span="12">
+				<component type="FooterInfo" />
+				<component type="FooterPlaces" />
+				<component type="FooterIcons" />
+			</cell>
+		</row>
+	</grid>
+
+</structure>

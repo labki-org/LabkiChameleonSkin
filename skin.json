@@ -1,0 +1,41 @@
+{
+	"_comment": "This skin.json is preserved for future use if a proper child skin is needed. Currently, we use Chameleon directly with custom layout/CSS.",
+	"name": "LabkiChameleonSkin",
+	"version": "0.1.0",
+	"author": [
+		"Aharoni Lab"
+	],
+	"url": "https://github.com/labki-org/LabkiChameleonSkin",
+	"descriptionmsg": "labkichameleonskin-desc",
+	"namemsg": "skinname-labkichameleonskin",
+	"license-name": "GPL-3.0-or-later",
+	"type": "skin",
+	"requires": {
+		"MediaWiki": ">= 1.39.0",
+		"skins": {
+			"chameleon": "*"
+		},
+		"extensions": {
+			"Bootstrap": "*"
+		}
+	},
+	"ValidSkinNames": {
+		"labkichameleonskin": {
+			"class": "LabkiChameleonSkin\\SkinLabkiChameleon",
+			"args": [
+				{
+					"name": "labkichameleonskin"
+				}
+			]
+		}
+	},
+	"MessagesDirs": {
+		"LabkiChameleonSkin": [
+			"i18n"
+		]
+	},
+	"AutoloadNamespaces": {
+		"LabkiChameleonSkin\\": "src/"
+	},
+	"manifest_version": 2
+}

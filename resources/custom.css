@@ -1,0 +1,100 @@
+/**
+ * LabkiChameleonSkin - Custom CSS
+ * 
+ * This file is loaded via LocalSettings.php to add custom styles
+ * on top of Chameleon's Bootstrap-based styling.
+ * 
+ * You can use Bootstrap 5 utility classes in your wiki content,
+ * and override styles here.
+ */
+
+/* ==========================================================================
+   CSS Custom Properties (Variables)
+   ========================================================================== */
+
+:root {
+    /* Brand Colors - customize these */
+    --labki-primary: #2c5282;
+    --labki-secondary: #4a5568;
+    --labki-accent: #38b2ac;
+    
+    /* You can override Bootstrap variables here too */
+    /* --bs-primary: var(--labki-primary); */
+}
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+
+/* Improve content readability */
+#mw-content-text {
+    line-height: 1.7;
+}
+
+/* Custom heading styles */
+.mw-headline {
+    /* Add your heading customizations here */
+}
+
+/* ==========================================================================
+   Navigation Customizations
+   ========================================================================== */
+
+/* Navbar tweaks */
+.navbar {
+    /* Custom navbar styles */
+}
+
+/* Sidebar customizations */
+#sidebar {
+    /* Custom sidebar styles */
+}
+
+/* ==========================================================================
+   Content Area
+   ========================================================================== */
+
+/* Main content wrapper */
+#content {
+    /* Custom content area styles */
+}
+
+/* Info boxes, notices */
+.mw-message-box {
+    border-radius: 0.375rem;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+#footer {
+    /* Custom footer styles */
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    /* Mobile-specific overrides */
+}
+
+@media (min-width: 992px) {
+    /* Desktop-specific overrides */
+}
+
+/* ==========================================================================
+   Page-specific Styles
+   ========================================================================== */
+
+/* Main page */
+.page-Main_Page #content {
+    /* Main page specific styles */
+}
+
+/* Special pages */
+.ns-special #content {
+    /* Special page styles */
+}
+

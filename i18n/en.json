@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Aharoni Lab"
+		],
+		"_comment": "These messages are for future use if the child skin approach is adopted."
+	},
+	"skinname-labkichameleonskin": "Labki Chameleon",
+	"labkichameleonskin-desc": "A Chameleon-based skin customized for Labki MediaWiki instances"
+}
