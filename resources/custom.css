@@ -1,11 +1,14 @@
 /**
  * LabkiChameleonSkin - Custom CSS
- * 
+ *  
  * This file is loaded via LocalSettings.php to add custom styles
  * on top of Chameleon's Bootstrap-based styling.
  * 
  * You can use Bootstrap 5 utility classes in your wiki content,
  * and override styles here.
+
+ To see how to customize further, refer to: 
+ https://github.com/hallowelt/mediawiki-skins-Chameleon/blob/master/docs/components.md
  */
 
 /* ==========================================================================

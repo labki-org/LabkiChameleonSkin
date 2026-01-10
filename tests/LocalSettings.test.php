@@ -20,7 +20,7 @@ $wgDefaultSkin = 'chameleon';
 // =============================================================================
 
 // Use our custom layout
-$egChameleonLayoutFile = '/mw-user-skins/LabkiChameleonSkin/layouts/default.xml';
+$egChameleonLayoutFile = '/mw-user-skins/LabkiChameleonSkin/layouts/stickyhead_dark_mode.xml';
 
 // Optional: External link styling
 $egChameleonExternalLinkbeforeRecognized = false;
@@ -31,7 +31,7 @@ $egChameleonExternalLinkbeforeRecognized = false;
 
 // Load custom CSS from our skin directory
 $wgResourceModules['skin.labki-chameleon.custom'] = [
-    'styles' => [ '/mw-user-skins/LabkiChameleonSkin/resources/custom.css' ],
+    'styles' => [ '/mw-user-skins/LabkiChameleonSkin/resources/dark_mode_sticky.css' ],
     'localBasePath' => '',
     'remoteBasePath' => '',
 ];
